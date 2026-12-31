@@ -125,9 +125,15 @@ class Pilot:
             self.pending=None
             return
         lot=(g.id,s['lot_index'])
+        left=s['remaining_ms']
+        if left<=0:
+            self.pending=None
+            return
+        phase=0 if left>7500 else 1 if left>5000 else 2 if left>2600 else 3
+        event=(*lot,phase)
         if self.pending:
             stamp,deadline,allowed,result=self.pending
-            if stamp!=lot or now>=deadline:
+            if stamp!=event or now>=deadline:
                 self.pending=None
             else:
                 try:
@@ -137,30 +143,30 @@ class Pilot:
                 self.pending=None
                 self.apply(g,now,allowed,answer)
                 return
-        # Decisions only at lot open, shopping window, loadout window and a late counterbid.
-        left=s['remaining_ms']
-        phase=0 if left>7500 else 1 if left>5000 else 2 if left>2600 else 3
-        event=(*lot,phase)
         if self.last and self.last[:2]==lot and self.last[2]>=phase:
             return
-        self.last=event
         if g.config.mode=='hybrid':
             if phase not in (0,3):return
             allowed=['bid']
-        elif self.provider:
-            # One inference per lot. No retries on invalid/late results.
-            if phase!=0:return
-            allowed=['bid','buy','select_item']
         else:
             allowed=[['bid'],['buy'],['select_item'],['bid']][phase]
         if allowed==['bid'] and g.high and g.high[0]==self.seat:return
-        v=snapshot(g,self.seat,now,allowed,self.memory)
+        # A late worker may finish during this window. Keep the opportunity
+        # until a request actually starts, without queueing parallel calls.
+        if self.provider is not None and not self.gate.acquire(False):return
+        self.last=event
+        try:
+            v=snapshot(g,self.seat,now,allowed,self.memory)
+        except Exception:
+            if self.provider is not None:self.gate.release()
+            raise
         if self.provider is None:
             self.apply(g,now,allowed,decide(self.model,v))
             return
-        if not self.gate.acquire(False):return
         result=Queue(1)
-        self.pending=(lot,now+min(6,left/1000),allowed,result)
+        window_ms=left-(7500,5000,2600,0)[phase]
+        v['decision_ms']=window_ms
+        self.pending=(event,now+window_ms/1000,allowed,result)
         def work():
             try:
                 result.put_nowait(self.provider(PROMPT,v))
