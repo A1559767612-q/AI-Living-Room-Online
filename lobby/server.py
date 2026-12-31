@@ -40,7 +40,7 @@ def configure_models(hub,names):
         vendor,_,model=name.partition(':')
         if vendor not in PROVIDERS or not re.fullmatch(r'[a-zA-Z0-9_.:-]{1,100}',model):
             raise ValueError('模型格式为 openai:模型名 或 deepseek:模型名')
-        if input(name+' 仅允许服主的观战房使用，每席每件拍品最多请求一次，可能计费。输入 YES 启用 > ')!='YES':
+        if input(name+' 仅允许服主的观战房使用，每席每件拍品最多请求四次（出价、购买、装备、追价），可能计费。输入 YES 启用 > ')!='YES':
             continue
         secret=getpass.getpass('本机临时 API Key > ')
         if not re.fullmatch(r'[!-~]{1,512}',secret):
