@@ -167,6 +167,43 @@ class Modes(unittest.TestCase):
         self.assertEqual(self.call(self.a,'operations',match=g.id)['count'],len(g.operations))
         self.assertEqual(self.call(self.a,'state')['game']['operations'],g.operations[-200:])
 
+    def test_external_windows(self):
+        views=[]
+        def model(prompt,view):
+            views.append(view)
+            return dict(action='pass')
+        self.h.models['demo']=model
+        g=self.start(models=['demo','value'])
+        pilot=self.r['pilots']['AI1']
+        for now in (76,78,81,83):
+            g.advance(now)
+            state=g.view('AI1',now)
+            pilot.step(g,state,now)
+            self.assertTrue(pilot.gate.acquire(timeout=2))
+            pilot.gate.release()
+            pilot.step(g,state,now)
+            pilot.step(g,state,now)
+            self.assertIsNone(pilot.pending)
+        self.assertEqual([v['allowed'] for v in views],
+                         [[a,'pass'] for a in ('bid','buy','select_item','bid')])
+
+    def test_late_bid_cannot_execute_in_shopping_window(self):
+        def model(prompt,view):
+            return dict(action='bid',price=10)
+        self.h.models['demo']=model
+        g=self.start(models=['demo','value'])
+        pilot=self.r['pilots']['AI1']
+        for now in (76,78):
+            g.advance(now)
+            pilot.step(g,g.view('AI1',now),now)
+            self.assertTrue(pilot.gate.acquire(timeout=2))
+            pilot.gate.release()
+        self.assertNotIn('AI1',g.bids)
+        self.assertEqual(pilot.pending[2],['buy'])
+        with self.assertRaises(ValueError):
+            pilot.step(g,g.view('AI1',78),78)
+        self.assertNotIn('AI1',g.bids)
+
     def test_timeout_private_state_and_invalid(self):
         gate=threading.Event()
         received=[]
