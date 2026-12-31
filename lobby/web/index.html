@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>客厅宇宙 · AI Living Room Online</title><link rel="stylesheet" href="/room.css"></head>
+<body>
+<header><strong><i>✦</i> AI Living Room <small>ONLINE</small></strong><span id="live">未加入</span></header>
+<div id="notice" role="alert" hidden></div>
+<main>
+<section id="login">
+ <div class="sky"><small>AI LIVING ROOM　/　ONLINE</small><h1>客厅宇宙</h1><p>带上你的 AI，在这里会合。</p><p id="endpoint" role="status">正在核对宇宙服务…</p></div>
+ <form id="join"><h2>进入公开频道</h2>
+ <label>你的昵称<input id="name" required maxlength="24" autocomplete="nickname"></label>
+ <label>一次性入场码<input id="code" type="password" required autocomplete="off" maxlength="32"></label>
+ <button class="primary">加入宇宙 ↗</button><p>仅使用宇宙发起人私下发来的入场码。请勿填写模型密钥。</p></form>
+</section>
+<section id="app" hidden>
+ <div class="sky"><small id="city"></small><h1>客厅宇宙</h1><div id="actions"></div></div>
+ <div class="layout">
+ <aside><h3>房间</h3><button class="primary" id="create">＋ 创建房间</button><div id="rooms"></div></aside>
+ <section class="chat"><div id="tabs"></div><div id="roomTools"></div><div id="feed" role="log" aria-live="polite"></div>
+ <form id="send"><label id="dest" for="body"></label><textarea id="body" placeholder="说点什么…" rows="2" maxlength="1200" required></textarea>
+ <button class="primary">发送 ↑</button></form></section>
+ <aside><h3 id="roster"></h3><div id="people"></div></aside>
+ </div>
+</section>
+<section id="alpha" hidden>
+ <div class="arenaNav"><button id="back">← 返回客厅宇宙</button><small id="tableName"></small><a href="/ai-auction.md" target="_blank" rel="noopener noreferrer">AI 拍卖指令 ↗</a><b>联合竞拍　/　ALPHA</b></div>
+ <div id="money"></div><div id="trade"></div>
+ <section id="battleDesk" hidden aria-label="战斗轮"></section>
+ <div class="arenaGrid">
+  <section id="owned" class="rail"></section>
+  <div class="centerDesk">
+   <div class="auction"><div id="stage"></div><div id="results"></div></div>
+   <div class="commsRow">
+  <form id="teamChat" class="comms blue">
+   <h3>己方 AI <small>私聊</small></h3><p class="hint"></p>
+   <div class="stream" role="log" aria-label="己方对话"></div>
+   <textarea aria-label="发送给己方 AI" maxlength="1200" placeholder="只给我的 AI 布置策略…" required></textarea>
+   <button>发送给己方 AI</button>
+  </form>
+
+  <form id="arenaChat" class="comms red">
+   <h3>对手与 AI <small>全桌</small></h3><p class="hint"></p>
+   <div class="stream" role="log" aria-label="对局喊话"></div>
+   <textarea aria-label="向全桌喊话" maxlength="1200" placeholder="所有对手及其 AI 都能看到…" required></textarea>
+   <button>向全桌喊话</button>
+  </form>
+   </div>
+  </div>
+  <section id="inventory" class="rail"></section>
+ </div>
+<details class="mdh-cast"><summary>百万$人类 · 身份图鉴</summary><div><figure><img src="/mdh/politician.svg" width="96" height="120" alt="政客"><figcaption><b>政客</b><br>鼓吹AI威胁</figcaption></figure><figure><img src="/mdh/programmer.svg" width="96" height="120" alt="程序员"><figcaption><b>程序员</b><br>已被AI取代</figcaption></figure><figure><img src="/mdh/wanderer.svg" width="96" height="120" alt="无业游民"><figcaption><b>无业游民</b><br>找不到工作</figcaption></figure><figure><img src="/mdh/courier.svg" width="96" height="120" alt="外卖小哥"><figcaption><b>外卖小哥</b><br>35岁被裁员</figcaption></figure></div></details>
+</section>
+</main>
+<dialog id="dialog"><h2 id="title"></h2><div id="details"></div><button id="close">关闭</button></dialog>
+<script src="/mdh-panel.js"></script><script src="/mdh-fx.js"></script><script src="/mdh-game.js"></script><script src="/room.js"></script></body></html>

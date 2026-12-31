@@ -1,0 +1,3275 @@
+{
+  "seed": 2077,
+  "2_base": {
+    "games": 1000,
+    "mean": 14.85,
+    "median": 14.05,
+    "p10": 9.0,
+    "p90": 21.3,
+    "within5": 0.006,
+    "within10": 0.163,
+    "over60": 0.0,
+    "draws": 1,
+    "stalemate": 0,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 12.3594,
+      "programmer": 12.3689,
+      "wanderer": 12.5752,
+      "courier": 12.6024
+    },
+    "cards": {
+      "D01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      }
+    },
+    "executions": null,
+    "counter": null,
+    "opportunities": 0
+  },
+  "2_items": {
+    "games": 1000,
+    "mean": 12.605,
+    "median": 12.0,
+    "p10": 5.55,
+    "p90": 19.9,
+    "within5": 0.083,
+    "within10": 0.339,
+    "over60": 0.0,
+    "draws": 19,
+    "stalemate": 0,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 9.4852,
+      "programmer": 9.7797,
+      "wanderer": 10.1091,
+      "courier": 9.5385
+    },
+    "cards": {
+      "D01": {
+        "uses": 73,
+        "usage": 0.0365,
+        "trigger": 0.2055,
+        "win": 0.4795,
+        "damage": 11.7671,
+        "heal": 0.0
+      },
+      "D02": {
+        "uses": 78,
+        "usage": 0.039,
+        "trigger": 1.0,
+        "win": 0.4615,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D03": {
+        "uses": 70,
+        "usage": 0.035,
+        "trigger": 1.0,
+        "win": 0.5286,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D04": {
+        "uses": 82,
+        "usage": 0.041,
+        "trigger": 1.0,
+        "win": 0.561,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D05": {
+        "uses": 83,
+        "usage": 0.0415,
+        "trigger": 0.8916,
+        "win": 0.4217,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D06": {
+        "uses": 67,
+        "usage": 0.0335,
+        "trigger": 1.0,
+        "win": 0.3433,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D07": {
+        "uses": 86,
+        "usage": 0.043,
+        "trigger": 0.3256,
+        "win": 0.4419,
+        "damage": 0.0,
+        "heal": 10.8721
+      },
+      "D08": {
+        "uses": 84,
+        "usage": 0.042,
+        "trigger": 1.0,
+        "win": 0.7024,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D09": {
+        "uses": 76,
+        "usage": 0.038,
+        "trigger": 1.0,
+        "win": 0.4342,
+        "damage": 47.1711,
+        "heal": 0.0
+      },
+      "D10": {
+        "uses": 84,
+        "usage": 0.042,
+        "trigger": 0.9643,
+        "win": 0.3333,
+        "damage": 173.2976,
+        "heal": 0.0
+      },
+      "P01": {
+        "uses": 82,
+        "usage": 0.041,
+        "trigger": 1.0,
+        "win": 0.4268,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P02": {
+        "uses": 73,
+        "usage": 0.0365,
+        "trigger": 0.8767,
+        "win": 0.4932,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P03": {
+        "uses": 96,
+        "usage": 0.048,
+        "trigger": 0.9375,
+        "win": 0.4688,
+        "damage": 21.0208,
+        "heal": 0.0
+      },
+      "P04": {
+        "uses": 89,
+        "usage": 0.0445,
+        "trigger": 0.6966,
+        "win": 0.3708,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P05": {
+        "uses": 87,
+        "usage": 0.0435,
+        "trigger": 0.092,
+        "win": 0.5402,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P06": {
+        "uses": 79,
+        "usage": 0.0395,
+        "trigger": 0.5443,
+        "win": 0.1013,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P07": {
+        "uses": 80,
+        "usage": 0.04,
+        "trigger": 0.9875,
+        "win": 0.45,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P08": {
+        "uses": 75,
+        "usage": 0.0375,
+        "trigger": 1.0,
+        "win": 0.6,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P09": {
+        "uses": 97,
+        "usage": 0.0485,
+        "trigger": 0.7113,
+        "win": 0.5567,
+        "damage": 0.0,
+        "heal": 32.8041
+      },
+      "P10": {
+        "uses": 95,
+        "usage": 0.0475,
+        "trigger": 0.9579,
+        "win": 0.4947,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G01": {
+        "uses": 103,
+        "usage": 0.0515,
+        "trigger": 1.0,
+        "win": 0.4757,
+        "damage": 87.9612,
+        "heal": 0.0
+      },
+      "G02": {
+        "uses": 95,
+        "usage": 0.0475,
+        "trigger": 1.0,
+        "win": 0.6737,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G03": {
+        "uses": 94,
+        "usage": 0.047,
+        "trigger": 1.0,
+        "win": 0.3936,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G04": {
+        "uses": 91,
+        "usage": 0.0455,
+        "trigger": 0.3077,
+        "win": 0.4835,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G05": {
+        "uses": 112,
+        "usage": 0.056,
+        "trigger": 1.0,
+        "win": 0.3929,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G06": {
+        "uses": 84,
+        "usage": 0.042,
+        "trigger": 0.9524,
+        "win": 0.4643,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G07": {
+        "uses": 89,
+        "usage": 0.0445,
+        "trigger": 0.3708,
+        "win": 0.5955,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G08": {
+        "uses": 98,
+        "usage": 0.049,
+        "trigger": 1.0,
+        "win": 0.8571,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G09": {
+        "uses": 83,
+        "usage": 0.0415,
+        "trigger": 1.0,
+        "win": 0.5181,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G10": {
+        "uses": 66,
+        "usage": 0.033,
+        "trigger": 0.6364,
+        "win": 0.4545,
+        "damage": 0.0,
+        "heal": 1.4091
+      },
+      "U01": {
+        "uses": 92,
+        "usage": 0.046,
+        "trigger": 0.8587,
+        "win": 0.5109,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U02": {
+        "uses": 88,
+        "usage": 0.044,
+        "trigger": 1.0,
+        "win": 0.4205,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U03": {
+        "uses": 80,
+        "usage": 0.04,
+        "trigger": 0.475,
+        "win": 0.55,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U04": {
+        "uses": 88,
+        "usage": 0.044,
+        "trigger": 0.8864,
+        "win": 0.4545,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U05": {
+        "uses": 70,
+        "usage": 0.035,
+        "trigger": 1.0,
+        "win": 0.3857,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U06": {
+        "uses": 78,
+        "usage": 0.039,
+        "trigger": 1.0,
+        "win": 0.4615,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U07": {
+        "uses": 80,
+        "usage": 0.04,
+        "trigger": 0.2125,
+        "win": 0.4125,
+        "damage": 0.0,
+        "heal": 7.1625
+      },
+      "U08": {
+        "uses": 99,
+        "usage": 0.0495,
+        "trigger": 0.8283,
+        "win": 0.5354,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U09": {
+        "uses": 99,
+        "usage": 0.0495,
+        "trigger": 0.6263,
+        "win": 0.5556,
+        "damage": 21.6061,
+        "heal": 0.0
+      },
+      "U10": {
+        "uses": 77,
+        "usage": 0.0385,
+        "trigger": 0.987,
+        "win": 0.1948,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E01": {
+        "uses": 58,
+        "usage": 0.029,
+        "trigger": 0.8966,
+        "win": 0.8276,
+        "damage": 63.2586,
+        "heal": 0.0
+      },
+      "E02": {
+        "uses": 83,
+        "usage": 0.0415,
+        "trigger": 0.9759,
+        "win": 0.4096,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E03": {
+        "uses": 101,
+        "usage": 0.0505,
+        "trigger": 0.9109,
+        "win": 0.5446,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E05": {
+        "uses": 95,
+        "usage": 0.0475,
+        "trigger": 1.0,
+        "win": 0.5579,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E06": {
+        "uses": 84,
+        "usage": 0.042,
+        "trigger": 0.6905,
+        "win": 0.5833,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E07": {
+        "uses": 90,
+        "usage": 0.045,
+        "trigger": 0.6111,
+        "win": 0.3667,
+        "damage": 26.5889,
+        "heal": 26.5889
+      },
+      "E08": {
+        "uses": 87,
+        "usage": 0.0435,
+        "trigger": 1.0,
+        "win": 0.6897,
+        "damage": 0.0,
+        "heal": 0.0
+      }
+    },
+    "executions": 1.0,
+    "counter": 1.0,
+    "opportunities": 2
+  },
+  "3_base": {
+    "games": 1000,
+    "mean": 17.081,
+    "median": 16.75,
+    "p10": 12.0,
+    "p90": 22.5,
+    "within5": 0.0,
+    "within10": 0.02,
+    "over60": 0.0,
+    "draws": 4,
+    "stalemate": 0,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 13.7466,
+      "programmer": 13.7837,
+      "wanderer": 14.0369,
+      "courier": 13.8142
+    },
+    "cards": {
+      "D01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      }
+    },
+    "executions": null,
+    "counter": null,
+    "opportunities": 0
+  },
+  "3_items": {
+    "games": 1000,
+    "mean": 16.389,
+    "median": 15.85,
+    "p10": 9.8,
+    "p90": 23.35,
+    "within5": 0.018,
+    "within10": 0.115,
+    "over60": 0.0,
+    "draws": 12,
+    "stalemate": 1,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 11.1612,
+      "programmer": 10.5661,
+      "wanderer": 11.9981,
+      "courier": 10.6488
+    },
+    "cards": {
+      "D01": {
+        "uses": 115,
+        "usage": 0.0383,
+        "trigger": 0.2087,
+        "win": 0.3478,
+        "damage": 8.1043,
+        "heal": 0.0
+      },
+      "D02": {
+        "uses": 112,
+        "usage": 0.0373,
+        "trigger": 1.0,
+        "win": 0.3393,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D03": {
+        "uses": 122,
+        "usage": 0.0407,
+        "trigger": 1.0,
+        "win": 0.2377,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D04": {
+        "uses": 111,
+        "usage": 0.037,
+        "trigger": 1.0,
+        "win": 0.3964,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D05": {
+        "uses": 122,
+        "usage": 0.0407,
+        "trigger": 0.8689,
+        "win": 0.2459,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D06": {
+        "uses": 120,
+        "usage": 0.04,
+        "trigger": 1.0,
+        "win": 0.2167,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D07": {
+        "uses": 134,
+        "usage": 0.0447,
+        "trigger": 0.3582,
+        "win": 0.3582,
+        "damage": 0.0,
+        "heal": 16.4403
+      },
+      "D08": {
+        "uses": 130,
+        "usage": 0.0433,
+        "trigger": 1.0,
+        "win": 0.3846,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D09": {
+        "uses": 109,
+        "usage": 0.0363,
+        "trigger": 1.0,
+        "win": 0.2018,
+        "damage": 44.1468,
+        "heal": 0.0
+      },
+      "D10": {
+        "uses": 131,
+        "usage": 0.0437,
+        "trigger": 0.9237,
+        "win": 0.2061,
+        "damage": 140.0076,
+        "heal": 0.0
+      },
+      "P01": {
+        "uses": 127,
+        "usage": 0.0423,
+        "trigger": 1.0,
+        "win": 0.378,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P02": {
+        "uses": 130,
+        "usage": 0.0433,
+        "trigger": 0.8769,
+        "win": 0.2462,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P03": {
+        "uses": 116,
+        "usage": 0.0387,
+        "trigger": 0.931,
+        "win": 0.3103,
+        "damage": 22.6034,
+        "heal": 0.0
+      },
+      "P04": {
+        "uses": 117,
+        "usage": 0.039,
+        "trigger": 0.8034,
+        "win": 0.2479,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P05": {
+        "uses": 132,
+        "usage": 0.044,
+        "trigger": 0.25,
+        "win": 0.25,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P06": {
+        "uses": 144,
+        "usage": 0.048,
+        "trigger": 0.7361,
+        "win": 0.0903,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P07": {
+        "uses": 129,
+        "usage": 0.043,
+        "trigger": 0.9457,
+        "win": 0.2481,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P08": {
+        "uses": 115,
+        "usage": 0.0383,
+        "trigger": 0.9043,
+        "win": 0.3478,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P09": {
+        "uses": 130,
+        "usage": 0.0433,
+        "trigger": 0.7308,
+        "win": 0.4077,
+        "damage": 0.0,
+        "heal": 37.7769
+      },
+      "P10": {
+        "uses": 123,
+        "usage": 0.041,
+        "trigger": 0.9512,
+        "win": 0.2764,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G01": {
+        "uses": 130,
+        "usage": 0.0433,
+        "trigger": 1.0,
+        "win": 0.2769,
+        "damage": 169.1538,
+        "heal": 0.0
+      },
+      "G02": {
+        "uses": 144,
+        "usage": 0.048,
+        "trigger": 1.0,
+        "win": 0.375,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G03": {
+        "uses": 116,
+        "usage": 0.0387,
+        "trigger": 1.0,
+        "win": 0.2241,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G04": {
+        "uses": 131,
+        "usage": 0.0437,
+        "trigger": 0.313,
+        "win": 0.3511,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G05": {
+        "uses": 128,
+        "usage": 0.0427,
+        "trigger": 1.0,
+        "win": 0.3359,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G06": {
+        "uses": 137,
+        "usage": 0.0457,
+        "trigger": 0.9635,
+        "win": 0.4088,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G07": {
+        "uses": 133,
+        "usage": 0.0443,
+        "trigger": 0.5865,
+        "win": 0.406,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G08": {
+        "uses": 129,
+        "usage": 0.043,
+        "trigger": 1.0,
+        "win": 0.5581,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G09": {
+        "uses": 132,
+        "usage": 0.044,
+        "trigger": 1.0,
+        "win": 0.3182,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G10": {
+        "uses": 129,
+        "usage": 0.043,
+        "trigger": 0.7209,
+        "win": 0.3178,
+        "damage": 0.0,
+        "heal": 5.7209
+      },
+      "U01": {
+        "uses": 115,
+        "usage": 0.0383,
+        "trigger": 0.887,
+        "win": 0.4087,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U02": {
+        "uses": 136,
+        "usage": 0.0453,
+        "trigger": 1.0,
+        "win": 0.3824,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U03": {
+        "uses": 113,
+        "usage": 0.0377,
+        "trigger": 0.7699,
+        "win": 0.4425,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U04": {
+        "uses": 132,
+        "usage": 0.044,
+        "trigger": 0.8939,
+        "win": 0.4242,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U05": {
+        "uses": 120,
+        "usage": 0.04,
+        "trigger": 1.0,
+        "win": 0.2917,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U06": {
+        "uses": 117,
+        "usage": 0.039,
+        "trigger": 1.0,
+        "win": 0.3504,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U07": {
+        "uses": 107,
+        "usage": 0.0357,
+        "trigger": 0.2804,
+        "win": 0.3271,
+        "damage": 0.0,
+        "heal": 15.3551
+      },
+      "U08": {
+        "uses": 134,
+        "usage": 0.0447,
+        "trigger": 0.8507,
+        "win": 0.3433,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U09": {
+        "uses": 148,
+        "usage": 0.0493,
+        "trigger": 0.7027,
+        "win": 0.3446,
+        "damage": 25.3311,
+        "heal": 0.0
+      },
+      "U10": {
+        "uses": 114,
+        "usage": 0.038,
+        "trigger": 0.9649,
+        "win": 0.2193,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E01": {
+        "uses": 121,
+        "usage": 0.0403,
+        "trigger": 0.9091,
+        "win": 0.3884,
+        "damage": 65.3967,
+        "heal": 0.0
+      },
+      "E02": {
+        "uses": 120,
+        "usage": 0.04,
+        "trigger": 0.8833,
+        "win": 0.2667,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E03": {
+        "uses": 133,
+        "usage": 0.0443,
+        "trigger": 0.8195,
+        "win": 0.3308,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E04": {
+        "uses": 126,
+        "usage": 0.042,
+        "trigger": 0.9206,
+        "win": 0.4524,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E05": {
+        "uses": 121,
+        "usage": 0.0403,
+        "trigger": 1.0,
+        "win": 0.405,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E06": {
+        "uses": 125,
+        "usage": 0.0417,
+        "trigger": 0.744,
+        "win": 0.44,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E07": {
+        "uses": 123,
+        "usage": 0.041,
+        "trigger": 0.7805,
+        "win": 0.2195,
+        "damage": 34.8293,
+        "heal": 34.8293
+      },
+      "E08": {
+        "uses": 117,
+        "usage": 0.039,
+        "trigger": 1.0,
+        "win": 0.453,
+        "damage": 0.0,
+        "heal": 0.0
+      }
+    },
+    "executions": 1.9385,
+    "counter": 1.0,
+    "opportunities": 11
+  },
+  "4_base": {
+    "games": 1000,
+    "mean": 18.803,
+    "median": 18.3,
+    "p10": 14.15,
+    "p90": 23.85,
+    "within5": 0.0,
+    "within10": 0.0,
+    "over60": 0.0,
+    "draws": 0,
+    "stalemate": 0,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 14.0622,
+      "programmer": 13.8844,
+      "wanderer": 14.0015,
+      "courier": 14.1508
+    },
+    "cards": {
+      "D01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      }
+    },
+    "executions": null,
+    "counter": null,
+    "opportunities": 0
+  },
+  "4_items": {
+    "games": 1000,
+    "mean": 19.27,
+    "median": 18.674999999999997,
+    "p10": 12.5,
+    "p90": 26.55,
+    "within5": 0.006,
+    "within10": 0.033,
+    "over60": 0.0,
+    "draws": 9,
+    "stalemate": 0,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 12.1001,
+      "programmer": 11.0878,
+      "wanderer": 12.1488,
+      "courier": 11.5914
+    },
+    "cards": {
+      "D01": {
+        "uses": 172,
+        "usage": 0.043,
+        "trigger": 0.2093,
+        "win": 0.1686,
+        "damage": 10.3081,
+        "heal": 0.0
+      },
+      "D02": {
+        "uses": 176,
+        "usage": 0.044,
+        "trigger": 1.0,
+        "win": 0.2386,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D03": {
+        "uses": 174,
+        "usage": 0.0435,
+        "trigger": 1.0,
+        "win": 0.2241,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D04": {
+        "uses": 169,
+        "usage": 0.0423,
+        "trigger": 1.0,
+        "win": 0.284,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D05": {
+        "uses": 161,
+        "usage": 0.0403,
+        "trigger": 0.8509,
+        "win": 0.2609,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D06": {
+        "uses": 184,
+        "usage": 0.046,
+        "trigger": 1.0,
+        "win": 0.0924,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D07": {
+        "uses": 149,
+        "usage": 0.0372,
+        "trigger": 0.3289,
+        "win": 0.3624,
+        "damage": 0.0,
+        "heal": 18.1879
+      },
+      "D08": {
+        "uses": 159,
+        "usage": 0.0398,
+        "trigger": 1.0,
+        "win": 0.3082,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D09": {
+        "uses": 166,
+        "usage": 0.0415,
+        "trigger": 1.0,
+        "win": 0.1566,
+        "damage": 43.7952,
+        "heal": 0.0
+      },
+      "D10": {
+        "uses": 155,
+        "usage": 0.0387,
+        "trigger": 0.9226,
+        "win": 0.2258,
+        "damage": 121.3677,
+        "heal": 0.0
+      },
+      "P01": {
+        "uses": 162,
+        "usage": 0.0405,
+        "trigger": 1.0,
+        "win": 0.2593,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P02": {
+        "uses": 175,
+        "usage": 0.0437,
+        "trigger": 0.8343,
+        "win": 0.2057,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P03": {
+        "uses": 192,
+        "usage": 0.048,
+        "trigger": 0.8854,
+        "win": 0.1198,
+        "damage": 21.4635,
+        "heal": 0.0
+      },
+      "P04": {
+        "uses": 174,
+        "usage": 0.0435,
+        "trigger": 0.7414,
+        "win": 0.1667,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P05": {
+        "uses": 178,
+        "usage": 0.0445,
+        "trigger": 0.2584,
+        "win": 0.2303,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P06": {
+        "uses": 148,
+        "usage": 0.037,
+        "trigger": 0.7703,
+        "win": 0.0743,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P07": {
+        "uses": 164,
+        "usage": 0.041,
+        "trigger": 0.872,
+        "win": 0.1829,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P08": {
+        "uses": 164,
+        "usage": 0.041,
+        "trigger": 0.8963,
+        "win": 0.372,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P09": {
+        "uses": 169,
+        "usage": 0.0423,
+        "trigger": 0.6982,
+        "win": 0.3136,
+        "damage": 0.0,
+        "heal": 34.7456
+      },
+      "P10": {
+        "uses": 178,
+        "usage": 0.0445,
+        "trigger": 0.8933,
+        "win": 0.2472,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G01": {
+        "uses": 153,
+        "usage": 0.0382,
+        "trigger": 1.0,
+        "win": 0.2614,
+        "damage": 240.2941,
+        "heal": 0.0
+      },
+      "G02": {
+        "uses": 186,
+        "usage": 0.0465,
+        "trigger": 1.0,
+        "win": 0.2419,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G03": {
+        "uses": 160,
+        "usage": 0.04,
+        "trigger": 1.0,
+        "win": 0.2375,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G04": {
+        "uses": 157,
+        "usage": 0.0393,
+        "trigger": 0.3822,
+        "win": 0.2293,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G05": {
+        "uses": 161,
+        "usage": 0.0403,
+        "trigger": 1.0,
+        "win": 0.2484,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G06": {
+        "uses": 183,
+        "usage": 0.0457,
+        "trigger": 0.9344,
+        "win": 0.2514,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G07": {
+        "uses": 151,
+        "usage": 0.0377,
+        "trigger": 0.7086,
+        "win": 0.245,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G08": {
+        "uses": 183,
+        "usage": 0.0457,
+        "trigger": 1.0,
+        "win": 0.4754,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G09": {
+        "uses": 165,
+        "usage": 0.0413,
+        "trigger": 1.0,
+        "win": 0.1939,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G10": {
+        "uses": 167,
+        "usage": 0.0418,
+        "trigger": 0.8743,
+        "win": 0.1916,
+        "damage": 0.0,
+        "heal": 8.5988
+      },
+      "U01": {
+        "uses": 171,
+        "usage": 0.0428,
+        "trigger": 0.8655,
+        "win": 0.3158,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U02": {
+        "uses": 156,
+        "usage": 0.039,
+        "trigger": 1.0,
+        "win": 0.2564,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U03": {
+        "uses": 170,
+        "usage": 0.0425,
+        "trigger": 0.8824,
+        "win": 0.3235,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U04": {
+        "uses": 174,
+        "usage": 0.0435,
+        "trigger": 0.8966,
+        "win": 0.1897,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U05": {
+        "uses": 162,
+        "usage": 0.0405,
+        "trigger": 1.0,
+        "win": 0.2469,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U06": {
+        "uses": 161,
+        "usage": 0.0403,
+        "trigger": 1.0,
+        "win": 0.2174,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U07": {
+        "uses": 177,
+        "usage": 0.0442,
+        "trigger": 0.2938,
+        "win": 0.2768,
+        "damage": 0.0,
+        "heal": 13.4463
+      },
+      "U08": {
+        "uses": 174,
+        "usage": 0.0435,
+        "trigger": 0.8046,
+        "win": 0.2816,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U09": {
+        "uses": 149,
+        "usage": 0.0372,
+        "trigger": 0.7718,
+        "win": 0.2886,
+        "damage": 27.7114,
+        "heal": 0.0
+      },
+      "U10": {
+        "uses": 153,
+        "usage": 0.0382,
+        "trigger": 0.9281,
+        "win": 0.1307,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E01": {
+        "uses": 168,
+        "usage": 0.042,
+        "trigger": 0.9286,
+        "win": 0.2857,
+        "damage": 65.9107,
+        "heal": 0.0
+      },
+      "E02": {
+        "uses": 168,
+        "usage": 0.042,
+        "trigger": 0.8631,
+        "win": 0.256,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E03": {
+        "uses": 156,
+        "usage": 0.039,
+        "trigger": 0.7821,
+        "win": 0.1667,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E04": {
+        "uses": 142,
+        "usage": 0.0355,
+        "trigger": 0.9225,
+        "win": 0.3099,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E05": {
+        "uses": 173,
+        "usage": 0.0432,
+        "trigger": 1.0,
+        "win": 0.2948,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E06": {
+        "uses": 170,
+        "usage": 0.0425,
+        "trigger": 0.8353,
+        "win": 0.3412,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E07": {
+        "uses": 151,
+        "usage": 0.0377,
+        "trigger": 0.7351,
+        "win": 0.2119,
+        "damage": 33.649,
+        "heal": 33.649
+      },
+      "E08": {
+        "uses": 190,
+        "usage": 0.0475,
+        "trigger": 1.0,
+        "win": 0.4105,
+        "damage": 0.0,
+        "heal": 0.0
+      }
+    },
+    "executions": 2.8235,
+    "counter": 1.0,
+    "opportunities": 19
+  },
+  "5_base": {
+    "games": 1000,
+    "mean": 19.904,
+    "median": 19.55,
+    "p10": 15.35,
+    "p90": 24.75,
+    "within5": 0.0,
+    "within10": 0.001,
+    "over60": 0.0,
+    "draws": 4,
+    "stalemate": 0,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 14.0426,
+      "programmer": 13.9075,
+      "wanderer": 13.9111,
+      "courier": 14.0477
+    },
+    "cards": {
+      "D01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "D10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "P10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "G10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U09": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "U10": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E01": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E02": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E03": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E04": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E05": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E06": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E07": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      },
+      "E08": {
+        "uses": 0,
+        "usage": 0.0,
+        "trigger": null,
+        "win": null,
+        "damage": null,
+        "heal": null
+      }
+    },
+    "executions": null,
+    "counter": null,
+    "opportunities": 0
+  },
+  "5_items": {
+    "games": 1000,
+    "mean": 20.313,
+    "median": 19.7,
+    "p10": 13.8,
+    "p90": 27.0,
+    "within5": 0.003,
+    "within10": 0.018,
+    "over60": 0.001,
+    "draws": 14,
+    "stalemate": 0,
+    "cutoff": 0,
+    "abnormal": 0,
+    "survival": {
+      "politician": 11.3234,
+      "programmer": 10.6125,
+      "wanderer": 11.9924,
+      "courier": 11.4764
+    },
+    "cards": {
+      "D01": {
+        "uses": 212,
+        "usage": 0.0424,
+        "trigger": 0.2311,
+        "win": 0.1604,
+        "damage": 9.4434,
+        "heal": 0.0
+      },
+      "D02": {
+        "uses": 210,
+        "usage": 0.042,
+        "trigger": 1.0,
+        "win": 0.181,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D03": {
+        "uses": 212,
+        "usage": 0.0424,
+        "trigger": 1.0,
+        "win": 0.1274,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D04": {
+        "uses": 204,
+        "usage": 0.0408,
+        "trigger": 1.0,
+        "win": 0.2647,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D05": {
+        "uses": 215,
+        "usage": 0.043,
+        "trigger": 0.8512,
+        "win": 0.2047,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D06": {
+        "uses": 212,
+        "usage": 0.0424,
+        "trigger": 1.0,
+        "win": 0.0896,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D07": {
+        "uses": 209,
+        "usage": 0.0418,
+        "trigger": 0.3301,
+        "win": 0.2919,
+        "damage": 0.0,
+        "heal": 23.3254
+      },
+      "D08": {
+        "uses": 219,
+        "usage": 0.0438,
+        "trigger": 1.0,
+        "win": 0.1872,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "D09": {
+        "uses": 220,
+        "usage": 0.044,
+        "trigger": 1.0,
+        "win": 0.1273,
+        "damage": 42.1864,
+        "heal": 0.0
+      },
+      "D10": {
+        "uses": 209,
+        "usage": 0.0418,
+        "trigger": 0.8947,
+        "win": 0.1914,
+        "damage": 114.5502,
+        "heal": 0.0
+      },
+      "P01": {
+        "uses": 197,
+        "usage": 0.0394,
+        "trigger": 1.0,
+        "win": 0.2538,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P02": {
+        "uses": 202,
+        "usage": 0.0404,
+        "trigger": 0.7624,
+        "win": 0.1535,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P03": {
+        "uses": 207,
+        "usage": 0.0414,
+        "trigger": 0.8551,
+        "win": 0.1111,
+        "damage": 18.8647,
+        "heal": 0.0
+      },
+      "P04": {
+        "uses": 208,
+        "usage": 0.0416,
+        "trigger": 0.7452,
+        "win": 0.1587,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P05": {
+        "uses": 208,
+        "usage": 0.0416,
+        "trigger": 0.2837,
+        "win": 0.1779,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P06": {
+        "uses": 206,
+        "usage": 0.0412,
+        "trigger": 0.8301,
+        "win": 0.068,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P07": {
+        "uses": 204,
+        "usage": 0.0408,
+        "trigger": 0.8333,
+        "win": 0.1569,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P08": {
+        "uses": 188,
+        "usage": 0.0376,
+        "trigger": 0.8564,
+        "win": 0.2394,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "P09": {
+        "uses": 208,
+        "usage": 0.0416,
+        "trigger": 0.6923,
+        "win": 0.2788,
+        "damage": 0.0,
+        "heal": 34.3125
+      },
+      "P10": {
+        "uses": 214,
+        "usage": 0.0428,
+        "trigger": 0.8692,
+        "win": 0.2103,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G01": {
+        "uses": 205,
+        "usage": 0.041,
+        "trigger": 1.0,
+        "win": 0.1756,
+        "damage": 312.5854,
+        "heal": 0.0
+      },
+      "G02": {
+        "uses": 202,
+        "usage": 0.0404,
+        "trigger": 1.0,
+        "win": 0.1733,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G03": {
+        "uses": 222,
+        "usage": 0.0444,
+        "trigger": 1.0,
+        "win": 0.1081,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G04": {
+        "uses": 206,
+        "usage": 0.0412,
+        "trigger": 0.3204,
+        "win": 0.1796,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G05": {
+        "uses": 228,
+        "usage": 0.0456,
+        "trigger": 1.0,
+        "win": 0.2412,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G06": {
+        "uses": 225,
+        "usage": 0.045,
+        "trigger": 0.8889,
+        "win": 0.1689,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G07": {
+        "uses": 172,
+        "usage": 0.0344,
+        "trigger": 0.7674,
+        "win": 0.2674,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G08": {
+        "uses": 198,
+        "usage": 0.0396,
+        "trigger": 1.0,
+        "win": 0.399,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G09": {
+        "uses": 208,
+        "usage": 0.0416,
+        "trigger": 1.0,
+        "win": 0.125,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "G10": {
+        "uses": 223,
+        "usage": 0.0446,
+        "trigger": 0.8296,
+        "win": 0.2152,
+        "damage": 0.0,
+        "heal": 6.3901
+      },
+      "U01": {
+        "uses": 199,
+        "usage": 0.0398,
+        "trigger": 0.8844,
+        "win": 0.3015,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U02": {
+        "uses": 202,
+        "usage": 0.0404,
+        "trigger": 1.0,
+        "win": 0.2228,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U03": {
+        "uses": 204,
+        "usage": 0.0408,
+        "trigger": 0.9559,
+        "win": 0.25,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U04": {
+        "uses": 198,
+        "usage": 0.0396,
+        "trigger": 0.9091,
+        "win": 0.2222,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U05": {
+        "uses": 199,
+        "usage": 0.0398,
+        "trigger": 1.0,
+        "win": 0.1407,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U06": {
+        "uses": 212,
+        "usage": 0.0424,
+        "trigger": 1.0,
+        "win": 0.1415,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U07": {
+        "uses": 207,
+        "usage": 0.0414,
+        "trigger": 0.2657,
+        "win": 0.2029,
+        "damage": 0.0,
+        "heal": 11.5556
+      },
+      "U08": {
+        "uses": 211,
+        "usage": 0.0422,
+        "trigger": 0.8152,
+        "win": 0.1564,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "U09": {
+        "uses": 200,
+        "usage": 0.04,
+        "trigger": 0.84,
+        "win": 0.19,
+        "damage": 27.52,
+        "heal": 0.0
+      },
+      "U10": {
+        "uses": 212,
+        "usage": 0.0424,
+        "trigger": 0.9057,
+        "win": 0.0472,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E01": {
+        "uses": 222,
+        "usage": 0.0444,
+        "trigger": 0.9099,
+        "win": 0.2162,
+        "damage": 61.3378,
+        "heal": 0.0
+      },
+      "E02": {
+        "uses": 200,
+        "usage": 0.04,
+        "trigger": 0.79,
+        "win": 0.165,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E03": {
+        "uses": 212,
+        "usage": 0.0424,
+        "trigger": 0.7642,
+        "win": 0.1981,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E04": {
+        "uses": 193,
+        "usage": 0.0386,
+        "trigger": 0.8964,
+        "win": 0.2383,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E05": {
+        "uses": 211,
+        "usage": 0.0422,
+        "trigger": 1.0,
+        "win": 0.237,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E06": {
+        "uses": 236,
+        "usage": 0.0472,
+        "trigger": 0.8602,
+        "win": 0.3432,
+        "damage": 0.0,
+        "heal": 0.0
+      },
+      "E07": {
+        "uses": 227,
+        "usage": 0.0454,
+        "trigger": 0.7093,
+        "win": 0.1542,
+        "damage": 29.8722,
+        "heal": 29.8722
+      },
+      "E08": {
+        "uses": 202,
+        "usage": 0.0404,
+        "trigger": 1.0,
+        "win": 0.3861,
+        "damage": 0.0,
+        "heal": 0.0
+      }
+    },
+    "executions": 3.6341,
+    "counter": 1.0,
+    "opportunities": 21
+  }
+}
